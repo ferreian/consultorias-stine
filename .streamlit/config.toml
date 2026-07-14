@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#27AE60"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAF9"
+textColor = "#1A1A1A"
+font = "Helvetica Neue, Helvetica, Arial, sans-serif"
+
+[[theme.fontFaces]]
+family = "Helvetica Neue"
+url = "app/static/HelveticaNeue-Roman.otf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Helvetica Neue"
+url = "app/static/HelveticaNeue-Medium.otf"
+weight = 500
+
+# sem Bold no pacote: o peso 700 usa o Medium real,
+# evitando o negrito sintetizado (faux bold) que distorce o traço
+[[theme.fontFaces]]
+family = "Helvetica Neue"
+url = "app/static/HelveticaNeue-Medium.otf"
+weight = 700
+
+[server]
+maxUploadSize = 200
+enableStaticServing = true
